@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background-color: #1a1a2e;
+}
+
+.sidebar {
+  width: 320px;
+  background: linear-gradient(180deg, #16213e 0%, #1a1a2e 100%);
+  color: white;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #2a2a4a;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.sidebar-header {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.sidebar-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #4ecdc4, #556270);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #8888aa;
+}
+
+.section {
+  margin-bottom: 28px;
+}
+
+.section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #aaaacc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  pointer-events: auto;
+  position: relative;
+  z-index: 101;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4ecdc4, #44a08d);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(78, 205, 196, 0.4);
+}
+
+.btn-secondary {
+  background: #2a2a4a;
+  color: #ccccdd;
+  border: 1px solid #3a3a5a;
+}
+
+.btn-secondary:hover {
+  background: #3a3a5a;
+  border-color: #4a4a6a;
+}
+
+.file-name {
+  font-size: 12px;
+  color: #8888aa;
+  padding: 8px 12px;
+  background: #2a2a4a;
+  border-radius: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mode-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mode-btn {
+  padding: 10px 14px;
+  border: 1px solid #3a3a5a;
+  background: #2a2a4a;
+  color: #aaaacc;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  pointer-events: auto;
+  position: relative;
+  z-index: 101;
+}
+
+.mode-btn:hover {
+  background: #3a3a5a;
+  border-color: #4a4a6a;
+}
+
+.mode-btn.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: transparent;
+  color: white;
+}
+
+.info-panel {
+  background: #2a2a4a;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #3a3a5a;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-size: 13px;
+  color: #aaaacc;
+}
+
+.info-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4ecdc4;
+}
+
+.element-section, .bond-section {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #3a3a5a;
+}
+
+.element-section h4, .bond-section h4 {
+  font-size: 12px;
+  color: #8888aa;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.element-list, .bond-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.element-item, .bond-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: #1a1a2e;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.element-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.element-name, .bond-type {
+  color: #ccccdd;
+  font-weight: 500;
+}
+
+.element-count, .bond-count {
+  color: #4ecdc4;
+  font-weight: 600;
+}
+
+.help-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.help-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #2a2a4a;
+  border-radius: 6px;
+}
+
+.help-icon {
+  font-size: 12px;
+  color: #aaaacc;
+}
+
+.help-text {
+  font-size: 12px;
+  color: #ccccdd;
+  font-weight: 500;
+}
+
+.viewer {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3a5a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4a4a6a;
+}

@@ -1,0 +1,20 @@
+HEADER    DOUBLE BOND TEST                        01-JAN-00   C2H4
+TITLE     ETHYLENE MOLECULE - DOUBLE BOND TEST
+COMPND    ETHYLENE (C2H4)
+AUTHOR    GENERATED FOR MOLECULAR VISUALIZATION SYSTEM TESTING
+REMARK   1 Ethylene molecule for double bond testing
+REMARK   2 Contains: 2 Carbon, 4 Hydrogen atoms
+REMARK   3 Features: Carbon-Carbon double bond
+ATOM      1  C1  ETH A   1      -0.665   0.000   0.000  1.00  0.00           C
+ATOM      2  C2  ETH A   1       0.665   0.000   0.000  1.00  0.00           C
+ATOM      3  H1  ETH A   1      -1.228   0.935   0.000  1.00  0.00           H
+ATOM      4  H2  ETH A   1      -1.228  -0.935   0.000  1.00  0.00           H
+ATOM      5  H3  ETH A   1       1.228   0.935   0.000  1.00  0.00           H
+ATOM      6  H4  ETH A   1       1.228  -0.935   0.000  1.00  0.00           H
+CONECT    1    2    2    3    4
+CONECT    2    1    1    5    6
+CONECT    3    1
+CONECT    4    1
+CONECT    5    2
+CONECT    6    2
+END

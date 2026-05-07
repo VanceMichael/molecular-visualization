@@ -1,0 +1,14 @@
+HEADER    SIMPLE MOLECULE                         01-JAN-00   H2O
+TITLE     WATER MOLECULE - SIMPLE TEST CASE
+COMPND    WATER (H2O)
+AUTHOR    GENERATED FOR MOLECULAR VISUALIZATION SYSTEM TESTING
+REMARK   1 Simple water molecule for basic functionality testing
+REMARK   2 Contains: 1 Oxygen, 2 Hydrogen atoms
+REMARK   3 Bond angle: 104.5 degrees
+ATOM      1  O   HOH A   1       0.000   0.000   0.000  1.00  0.00           O
+ATOM      2  H1  HOH A   1       0.757   0.587   0.000  1.00  0.00           H
+ATOM      3  H2  HOH A   1      -0.757   0.587   0.000  1.00  0.00           H
+CONECT    1    2    3
+CONECT    2    1
+CONECT    3    1
+END

@@ -1,0 +1,16 @@
+HEADER    TRIPLE BOND TEST                        01-JAN-00   C2H2
+TITLE     ACETYLENE MOLECULE - TRIPLE BOND TEST
+COMPND    ACETYLENE (C2H2)
+AUTHOR    GENERATED FOR MOLECULAR VISUALIZATION SYSTEM TESTING
+REMARK   1 Acetylene molecule for triple bond testing
+REMARK   2 Contains: 2 Carbon, 2 Hydrogen atoms
+REMARK   3 Features: Carbon-Carbon triple bond
+ATOM      1  C1  ACE A   1      -0.600   0.000   0.000  1.00  0.00           C
+ATOM      2  C2  ACE A   1       0.600   0.000   0.000  1.00  0.00           C
+ATOM      3  H1  ACE A   1      -1.660   0.000   0.000  1.00  0.00           H
+ATOM      4  H2  ACE A   1       1.660   0.000   0.000  1.00  0.00           H
+CONECT    1    2    2    2    3
+CONECT    2    1    1    1    4
+CONECT    3    1
+CONECT    4    2
+END

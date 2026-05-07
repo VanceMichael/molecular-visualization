@@ -1,0 +1,32 @@
+HEADER    AROMATIC RING TEST                      01-JAN-00   C6H6
+TITLE     BENZENE MOLECULE - AROMATIC RING TEST
+COMPND    BENZENE (C6H6)
+AUTHOR    GENERATED FOR MOLECULAR VISUALIZATION SYSTEM TESTING
+REMARK   1 Benzene molecule for aromatic ring testing
+REMARK   2 Contains: 6 Carbon, 6 Hydrogen atoms
+REMARK   3 Features: Aromatic ring with alternating double bonds
+ATOM      1  C1  BEN A   1       1.400   0.000   0.000  1.00  0.00           C
+ATOM      2  C2  BEN A   1       0.700   1.212   0.000  1.00  0.00           C
+ATOM      3  C3  BEN A   1      -0.700   1.212   0.000  1.00  0.00           C
+ATOM      4  C4  BEN A   1      -1.400   0.000   0.000  1.00  0.00           C
+ATOM      5  C5  BEN A   1      -0.700  -1.212   0.000  1.00  0.00           C
+ATOM      6  C6  BEN A   1       0.700  -1.212   0.000  1.00  0.00           C
+ATOM      7  H1  BEN A   1       2.490   0.000   0.000  1.00  0.00           H
+ATOM      8  H2  BEN A   1       1.245   2.156   0.000  1.00  0.00           H
+ATOM      9  H3  BEN A   1      -1.245   2.156   0.000  1.00  0.00           H
+ATOM     10  H4  BEN A   1      -2.490   0.000   0.000  1.00  0.00           H
+ATOM     11  H5  BEN A   1      -1.245  -2.156   0.000  1.00  0.00           H
+ATOM     12  H6  BEN A   1       1.245  -2.156   0.000  1.00  0.00           H
+CONECT    1    2    6    6    7
+CONECT    2    1    3    3    8
+CONECT    3    2    2    4    9
+CONECT    4    3    5    5   10
+CONECT    5    4    4    6   11
+CONECT    6    1    1    5   12
+CONECT    7    1
+CONECT    8    2
+CONECT    9    3
+CONECT   10    4
+CONECT   11    5
+CONECT   12    6
+END
